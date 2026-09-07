@@ -1,0 +1,52 @@
+[
+  {
+    "audit_id": "real-wipe-ba5ecae1d678",
+    "operation_type": "REAL_FILE_ERASURE",
+    "operation_scope": "REAL_SYSTEM_FILE",
+    "target_path": "C:\\Users\\HP\\ForensicVault_Live_Test\\suspect_evidence_document.txt",
+    "target_filename": "suspect_evidence_document.txt",
+    "pre_erasure_size": 0,
+    "pre_erasure_hash": "",
+    "post_erasure_hash": "",
+    "pattern": "dod_5220_22_m",
+    "passes": 3,
+    "start_timestamp": "",
+    "end_timestamp": "",
+    "duration_seconds": 0.0159,
+    "verification_passed": true,
+    "confirmation_typed": "suspect_evidence_document.txt",
+    "timestamp": "2026-09-07T10:20:14.648321+00:00"
+  },
+  {
+    "audit_id": "real-wipe-8a35bf8f8981",
+    "operation_type": "REAL_FILE_ERASURE",
+    "operation_scope": "REAL_SYSTEM_FILE",
+    "target_path": "C:\\Users\\HP\\ForensicVault_Live_Test\\suspect_evidence_document.txt",
+    "target_filename": "suspect_evidence_document.txt",
+    "pre_erasure_size": 2750,
+    "pre_erasure_hash": "1edc1e4109f23b147f5a294e5314969135cdd332e09fe6377d1cda2a0d1b77a9",
+    "post_erasure_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "pattern": "dod_5220_22_m",
+    "passes": 3,
+    "duration_seconds": 0.0281,
+    "verification_passed": true,
+    "confirmation_typed": "suspect_evidence_document.txt",
+    "timestamp": "2026-09-07T10:22:46.615189+00:00"
+  },
+  {
+    "audit_id": "real-wipe-90c13813f144",
+    "operation_type": "REAL_FILE_ERASURE",
+    "operation_scope": "REAL_SYSTEM_FILE",
+    "target_path": "C:\\Users\\HP\\OneDrive\\Desktop\\test_erase.txt",
+    "target_filename": "test_erase.txt",
+    "pre_erasure_size": 57,
+    "pre_erasure_hash": "740e064fa1dc47b6d27d9f2cd66fe4e805f070cdc376e9abccc72c424509774d",
+    "post_erasure_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "pattern": "dod_5220_22_m",
+    "passes": 3,
+    "duration_seconds": 0.0944,
+    "verification_passed": true,
+    "confirmation_typed": "test_erase.txt",
+    "timestamp": "2026-09-07T11:56:00.858285+00:00"
+  }
+]

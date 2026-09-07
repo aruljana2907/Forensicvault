@@ -1,0 +1,20 @@
+
+# Python backend
+backend/.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Forensic sandbox / test artifacts
+storage/erasure_sandbox/
+drive_sandbox/
+synthetic_test_disk.raw
+uploads/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+frontend/node_modules/
+frontend/dist/
+storage/recovered_files/*
+!storage/recovered_files/.gitkeep

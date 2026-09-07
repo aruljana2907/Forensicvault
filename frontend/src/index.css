@@ -1,0 +1,117 @@
+/* Global Base Styles & Design Tokens - Forensic Terminal Dark UI */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* Page background: near-black with slight green cast */
+  --bg-primary: #0a0d0a;
+  --bg-page: #0a0d0a;
+  
+  /* Cards / Panels: dark green-black */
+  --bg-surface: #0f1712;
+  --bg-surface-hover: #131e17;
+  --bg-surface-elevated: #111a14;
+  --bg-surface-inset: #080c09;
+  
+  /* Hairline 1px green-tinted borders */
+  --border-color: rgba(34, 255, 136, 0.18);
+  --border-subtle: rgba(34, 255, 136, 0.08);
+  --border-hover: rgba(34, 255, 136, 0.45);
+
+  /* High-contrast near-white and muted terminal text */
+  --text-main: #f2f5f3;
+  --text-secondary: #9aa69e;
+  --text-muted: #7c8a82;
+
+  /* Primary Accent: Neon / Matrix Green */
+  --accent: #22ff88;
+  --accent-hover: #2fff9a;
+  --accent-active: #1ae074;
+  --accent-bg: rgba(34, 255, 136, 0.1);
+  --accent-glow: rgba(34, 255, 136, 0.28);
+  --accent-border: rgba(34, 255, 136, 0.35);
+
+  /* Secondary Accent / Cyan-to-Green Gradient */
+  --accent-cyan: #3ee0c8;
+  --gradient-cyan-green: linear-gradient(90deg, #3ee0c8 0%, #22ff88 100%);
+
+  /* Status Colors */
+  --success: #22ff88;
+  --success-bg: rgba(34, 255, 136, 0.1);
+  --success-border: rgba(34, 255, 136, 0.35);
+  
+  --warning: #e8b944;
+  --warning-bg: rgba(232, 185, 68, 0.12);
+  --warning-border: rgba(232, 185, 68, 0.35);
+  
+  --danger: #ff5c5c;
+  --danger-bg: rgba(255, 92, 92, 0.12);
+  --danger-border: rgba(255, 92, 92, 0.35);
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+
+  /* Spacing Scale */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+
+  /* Border Radii: Large ~14-16px on cards, full pill on buttons/tabs/status chips */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 9999px;
+
+  /* Shadows & Depth */
+  --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.6);
+  --shadow-md: 0 4px 18px -2px rgba(0, 0, 0, 0.7), 0 0 12px -2px rgba(34, 255, 136, 0.08);
+  --shadow-lg: 0 14px 36px -4px rgba(0, 0, 0, 0.8), 0 0 20px -2px rgba(34, 255, 136, 0.15);
+  --shadow-glow-accent: 0 0 18px 0 rgba(34, 255, 136, 0.28);
+  --shadow-glow-card: 0 0 24px -4px rgba(34, 255, 136, 0.12);
+
+  /* Transitions */
+  --transition-fast: 160ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 220ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-primary);
+  /* Faint graph-paper grid texture: subtle 1px lines at ~4.5% opacity */
+  background-image: 
+    linear-gradient(rgba(34, 255, 136, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(34, 255, 136, 0.045) 1px, transparent 1px);
+  background-size: 28px 28px;
+  background-attachment: fixed;
+  color: var(--text-main);
+  line-height: 1.6;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  border-radius: var(--radius-pill);
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: all var(--transition-fast);
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+code, pre, .font-mono {
+  font-family: var(--font-mono);
+}

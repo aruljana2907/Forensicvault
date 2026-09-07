@@ -1,0 +1,38 @@
+{
+  "certificate_id": "769876e8-ee9b-4b29-bf79-5419e378a80b",
+  "target_path": "C:\\Users\\HP\\OneDrive\\Desktop\\FORENSICVAULT\\storage\\drive_sandbox\\virtual_drive_27d6c04c.img",
+  "target_type": "VIRTUAL_DRIVE",
+  "total_bytes": 267904,
+  "total_mb": 0.26,
+  "pattern_name": "dod_5220_22_m",
+  "passes_completed": 3,
+  "start_timestamp": "2026-09-06T16:10:39.162909+00:00",
+  "end_timestamp": "2026-09-06T16:10:39.209503+00:00",
+  "duration_seconds": 0.0463,
+  "pre_erasure_fingerprint": {
+    "sample_size_bytes": 267904,
+    "sample_offsets": [
+      0
+    ],
+    "samples": {
+      "0": "e9d7201b4b3ec2acb37939d2339fa08a62bad90fc19d629f4721d8e9d8b51db5"
+    },
+    "combined_hash": "e9d7201b4b3ec2acb37939d2339fa08a62bad90fc19d629f4721d8e9d8b51db5"
+  },
+  "post_erasure_fingerprint": {
+    "sample_size_bytes": 267904,
+    "sample_offsets": [
+      0
+    ],
+    "samples": {
+      "0": "71a70ec824d905f7620adcf07946af8dc07708894105d53188b35087c527dbee"
+    },
+    "combined_hash": "71a70ec824d905f7620adcf07946af8dc07708894105d53188b35087c527dbee"
+  },
+  "verification_status": "VERIFIED",
+  "verification_details": "Offset 0: pre-hash e9d7201b... -> post-hash 71a70ec8... (PURGED)",
+  "integrity_hash": "7fa74a7820f3c365d435592b16862102ca35743fc1a1adf5532ae8763d5818b6",
+  "signature": "0x560f0098862f3100b096828e1d07e744ace03409c64c4d3e7029a58a82bc2d2c616139c47d14b49307cafe3ab09fbaf8cdc0f240aae8fe9d5757296533545b5d1c",
+  "signed_by": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "operation_type": "DRIVE_ERASURE"
+}

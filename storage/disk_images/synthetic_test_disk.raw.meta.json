@@ -1,0 +1,52 @@
+{
+  "image_name": "synthetic_test_disk.raw",
+  "image_path": "C:\\Users\\HP\\OneDrive\\Desktop\\FORENSICVAULT\\storage\\disk_images\\synthetic_test_disk.raw",
+  "total_size_bytes": 5242880,
+  "size_mb": 5,
+  "seed": 1337,
+  "sector_size": 512,
+  "fragmented": false,
+  "embedded_files_count": 4,
+  "embedded_files": [
+    {
+      "file_type": "JPEG",
+      "filename": "sample_photo.jpg",
+      "extension": ".jpg",
+      "description": "Valid JFIF 1x1 JPEG",
+      "offset": 1206784,
+      "size": 148,
+      "end_offset": 1206932,
+      "sha256": "470eae2b7e0e4985bd46484c83beee0840c915288c58d9badaa2814c5a755946"
+    },
+    {
+      "file_type": "PNG",
+      "filename": "sample_logo.png",
+      "extension": ".png",
+      "description": "Valid 1x1 RGB PNG",
+      "offset": 2632704,
+      "size": 69,
+      "end_offset": 2632773,
+      "sha256": "b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640"
+    },
+    {
+      "file_type": "PDF",
+      "filename": "sample_document.pdf",
+      "extension": ".pdf",
+      "description": "Valid single-page PDF document",
+      "offset": 3365888,
+      "size": 490,
+      "end_offset": 3366378,
+      "sha256": "7cd490ca8f8e10c740f2f9a6a8af0a9da8194e0aecb1086daa83caacfd7d81e2"
+    },
+    {
+      "file_type": "ZIP",
+      "filename": "sample_archive.zip",
+      "extension": ".zip",
+      "description": "Valid ZIP archive with evidence records",
+      "offset": 5163008,
+      "size": 380,
+      "end_offset": 5163388,
+      "sha256": "ff0feb5b3ab1df31cb25c2cc40f7f0915dacc9f28652bd1f0476746e357bd80b"
+    }
+  ]
+}

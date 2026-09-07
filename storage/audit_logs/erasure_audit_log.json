@@ -1,0 +1,436 @@
+[
+  {
+    "id": "c71b06e2-1293-4a9b-984a-e3a985be9b32",
+    "original_path": "C:\\Users\\HP\\OneDrive\\Desktop\\FORENSICVAULT\\storage\\erasure_sandbox\\demo_confidential_2ddcc037.txt",
+    "original_filename": "demo_confidential_2ddcc037.txt",
+    "original_size": 493,
+    "pre_erasure_sha256": "f3ce330e887a0dc7f03e468b23f4f0d020e440e2e3191f9526c6465ad7587b56",
+    "pattern_name": "dod_5220_22_m",
+    "passes_completed": 3,
+    "timestamp": "2026-09-06T11:10:55.488338+00:00",
+    "duration_seconds": 0.019,
+    "status": "SUCCESS",
+    "error": null,
+    "metadata_stripped": true
+  },
+  {
+    "id": "4dd8d294-792c-4e68-acc8-eb3e7e6f4cd3",
+    "original_path": "C:\\Users\\HP\\OneDrive\\Desktop\\FORENSICVAULT\\storage\\erasure_sandbox\\demo_confidential_6c3dd12a.txt",
+    "original_filename": "demo_confidential_6c3dd12a.txt",
+    "original_size": 485,
+    "pre_erasure_sha256": "c9773855ee32685bbe26bf232d8ccd11a7a1e77015b671115e8d6c964f1b4a53",
+    "pattern_name": "dod_5220_22_m",
+    "passes_completed": 3,
+    "timestamp": "2026-09-06T11:14:01.412403+00:00",
+    "duration_seconds": 0.0204,
+    "status": "SUCCESS",
+    "error": null,
+    "metadata_stripped": true
+  },
+  {
+    "id": "17181d65-e912-49ce-94b4-9099d4570bd8",
+    "original_path": "C:\\Users\\HP\\OneDrive\\Desktop\\FORENSICVAULT\\storage\\erasure_sandbox\\demo_confidential_b915d8f1.txt",
+    "original_filename": "demo_confidential_b915d8f1.txt",
+    "original_size": 485,
+    "pre_erasure_sha256": "53211050fc1dfff2d2b4d1c288c01e692f53e97768c46670b32ff3c373b3fdcc",
+    "pattern_name": "dod_5220_22_m",
+    "passes_completed": 3,
+    "timestamp": "2026-09-06T11:16:03.231261+00:00",
+    "duration_seconds": 0.0177,
+    "status": "SUCCESS",
+    "error": null,
+    "metadata_stripped": true
+  },
+  {
+    "id": "9e2f133f-12ff-4dd7-ac40-305d82100413",
+    "original_path": "C:\\Users\\HP\\OneDrive\\Desktop\\FORENSICVAULT\\storage\\erasure_sandbox\\demo_confidential_255cde97.txt",
+    "original_filename": "demo_confidential_255cde97.txt",
+    "original_size": 485,
+    "pre_erasure_sha256": "84c2634304699976f7be403b6e36a12649e0cd9f840ed0c2294c399758708597",
+    "pattern_name": "dod_5220_22_m",
+    "passes_completed": 3,
+    "timestamp": "2026-09-06T12:09:24.512705+00:00",
+    "duration_seconds": 0.0704,
+    "status": "SUCCESS",
+    "error": null,
+    "metadata_stripped": true
+  },
+  {
+    "id": "8db2e805-6798-4c81-ac5d-22d2824d0ec7",
+    "original_path": "C:\\Users\\HP\\OneDrive\\Desktop\\FORENSICVAULT\\storage\\erasure_sandbox\\demo_confidential_247b6e35.txt",
+    "original_filename": "demo_confidential_247b6e35.txt",
+    "original_size": 485,
+    "pre_erasure_sha256": "567765e102dd12fac0bb2f75497bed95ebcc57db0b5b09e7652da9a50d5d40d6",
+    "pattern_name": "dod_5220_22_m",
+    "passes_completed": 3,
+    "timestamp": "2026-09-06T12:44:29.814124+00:00",
+    "duration_seconds": 0.0659,
+    "status": "SUCCESS",
+    "error": null,
+    "metadata_stripped": true
+  },
+  {
+    "certificate_id": "b718d75c-5380-40e2-a908-cd233774eb4a",
+    "target_path": "C:\\Users\\HP\\OneDrive\\Desktop\\FORENSICVAULT\\storage\\drive_sandbox\\virtual_drive_1c096e51.img",
+    "target_type": "VIRTUAL_DRIVE",
+    "total_bytes": 267904,
+    "total_mb": 0.26,
+    "pattern_name": "dod_5220_22_m",
+    "passes_completed": 3,
+    "start_timestamp": "2026-09-06T16:05:28.267370+00:00",
+    "end_timestamp": "2026-09-06T16:05:28.271668+00:00",
+    "duration_seconds": 0.0087,
+    "pre_erasure_fingerprint": {
+      "sample_size_bytes": 267904,
+      "sample_offsets": [
+        0
+      ],
+      "samples": {
+        "0": "e9d7201b4b3ec2acb37939d2339fa08a62bad90fc19d629f4721d8e9d8b51db5"
+      },
+      "combined_hash": "e9d7201b4b3ec2acb37939d2339fa08a62bad90fc19d629f4721d8e9d8b51db5"
+    },
+    "post_erasure_fingerprint": {
+      "sample_size_bytes": 267904,
+      "sample_offsets": [
+        0
+      ],
+      "samples": {
+        "0": "7515f7e4f3dc362af2af4108ff68d55b1d4d15c5010e39e24223899d84f1b556"
+      },
+      "combined_hash": "7515f7e4f3dc362af2af4108ff68d55b1d4d15c5010e39e24223899d84f1b556"
+    },
+    "verification_status": "VERIFIED",
+    "verification_details": "Offset 0: pre-hash e9d7201b... -> post-hash 7515f7e4... (PURGED)",
+    "integrity_hash": "e6f0443973e0068b6974645388d10a28c46c262d3eb261f5b93b98f4bc868fa7",
+    "signature": "0x02c5af0fa3eb8a90bf429baa841b9ac8c982f9b7b1bc5fd595c650af7085921825ca6dc843927b2ba227e7f474fcd1d72d74cc8aaf29f58b900f8aca1002cbc91c",
+    "signed_by": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+    "operation_type": "DRIVE_ERASURE"
+  },
+  {
+    "certificate_id": "769876e8-ee9b-4b29-bf79-5419e378a80b",
+    "target_path": "C:\\Users\\HP\\OneDrive\\Desktop\\FORENSICVAULT\\storage\\drive_sandbox\\virtual_drive_27d6c04c.img",
+    "target_type": "VIRTUAL_DRIVE",
+    "total_bytes": 267904,
+    "total_mb": 0.26,
+    "pattern_name": "dod_5220_22_m",
+    "passes_completed": 3,
+    "start_timestamp": "2026-09-06T16:10:39.162909+00:00",
+    "end_timestamp": "2026-09-06T16:10:39.209503+00:00",
+    "duration_seconds": 0.0463,
+    "pre_erasure_fingerprint": {
+      "sample_size_bytes": 267904,
+      "sample_offsets": [
+        0
+      ],
+      "samples": {
+        "0": "e9d7201b4b3ec2acb37939d2339fa08a62bad90fc19d629f4721d8e9d8b51db5"
+      },
+      "combined_hash": "e9d7201b4b3ec2acb37939d2339fa08a62bad90fc19d629f4721d8e9d8b51db5"
+    },
+    "post_erasure_fingerprint": {
+      "sample_size_bytes": 267904,
+      "sample_offsets": [
+        0
+      ],
+      "samples": {
+        "0": "71a70ec824d905f7620adcf07946af8dc07708894105d53188b35087c527dbee"
+      },
+      "combined_hash": "71a70ec824d905f7620adcf07946af8dc07708894105d53188b35087c527dbee"
+    },
+    "verification_status": "VERIFIED",
+    "verification_details": "Offset 0: pre-hash e9d7201b... -> post-hash 71a70ec8... (PURGED)",
+    "integrity_hash": "7fa74a7820f3c365d435592b16862102ca35743fc1a1adf5532ae8763d5818b6",
+    "signature": "0x560f0098862f3100b096828e1d07e744ace03409c64c4d3e7029a58a82bc2d2c616139c47d14b49307cafe3ab09fbaf8cdc0f240aae8fe9d5757296533545b5d1c",
+    "signed_by": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+    "operation_type": "DRIVE_ERASURE"
+  },
+  {
+    "certificate_id": "4b3e301c-b653-4b79-b05a-4e2f85ed6976",
+    "target_path": "C:\\Users\\HP\\OneDrive\\Desktop\\FORENSICVAULT\\storage\\drive_sandbox\\virtual_drive_4067e454.img",
+    "target_type": "VIRTUAL_DRIVE",
+    "total_bytes": 267904,
+    "total_mb": 0.26,
+    "pattern_name": "dod_5220_22_m",
+    "passes_completed": 3,
+    "start_timestamp": "2026-09-06T16:17:24.714966+00:00",
+    "end_timestamp": "2026-09-06T16:17:24.734890+00:00",
+    "duration_seconds": 0.0202,
+    "pre_erasure_fingerprint": {
+      "sample_size_bytes": 267904,
+      "sample_offsets": [
+        0
+      ],
+      "samples": {
+        "0": "e9d7201b4b3ec2acb37939d2339fa08a62bad90fc19d629f4721d8e9d8b51db5"
+      },
+      "combined_hash": "e9d7201b4b3ec2acb37939d2339fa08a62bad90fc19d629f4721d8e9d8b51db5"
+    },
+    "post_erasure_fingerprint": {
+      "sample_size_bytes": 267904,
+      "sample_offsets": [
+        0
+      ],
+      "samples": {
+        "0": "5374d0d8797608f368f47e8ab6650e2bcc318058670687aee58e36618a230766"
+      },
+      "combined_hash": "5374d0d8797608f368f47e8ab6650e2bcc318058670687aee58e36618a230766"
+    },
+    "verification_status": "VERIFIED",
+    "verification_details": "Offset 0: pre-hash e9d7201b... -> post-hash 5374d0d8... (PURGED)",
+    "integrity_hash": "37b01ca9e49cfe031a43334b547b10a7973b660ff4100700a5600840bec52364",
+    "signature": "0xcfbb7234d8e3bd5c178475c695bb31af2d32786e224b90809cca8108963d59b312f386f7f4bb4f6f832eb837836679f0cb35171329cbe7b6ba5c87177be5e2a11c",
+    "signed_by": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+    "operation_type": "DRIVE_ERASURE"
+  },
+  {
+    "certificate_id": "7e089d63-b893-43a7-ab27-33a2781d3e27",
+    "target_path": "C:\\Users\\HP\\OneDrive\\Desktop\\FORENSICVAULT\\storage\\drive_sandbox\\virtual_drive_08d07c48.img",
+    "target_type": "VIRTUAL_DRIVE",
+    "total_bytes": 267904,
+    "total_mb": 0.26,
+    "pattern_name": "dod_5220_22_m",
+    "passes_completed": 3,
+    "start_timestamp": "2026-09-06T16:27:52.285756+00:00",
+    "end_timestamp": "2026-09-06T16:27:52.306226+00:00",
+    "duration_seconds": 0.023,
+    "pre_erasure_fingerprint": {
+      "sample_size_bytes": 267904,
+      "sample_offsets": [
+        0
+      ],
+      "samples": {
+        "0": "e9d7201b4b3ec2acb37939d2339fa08a62bad90fc19d629f4721d8e9d8b51db5"
+      },
+      "combined_hash": "e9d7201b4b3ec2acb37939d2339fa08a62bad90fc19d629f4721d8e9d8b51db5"
+    },
+    "post_erasure_fingerprint": {
+      "sample_size_bytes": 267904,
+      "sample_offsets": [
+        0
+      ],
+      "samples": {
+        "0": "28d9e66684329e5f78c88cf33bd95657dfa6a138751cb89dfdfa65ae7ab1edce"
+      },
+      "combined_hash": "28d9e66684329e5f78c88cf33bd95657dfa6a138751cb89dfdfa65ae7ab1edce"
+    },
+    "verification_status": "VERIFIED",
+    "verification_details": "Offset 0: pre-hash e9d7201b... -> post-hash 28d9e666... (PURGED)",
+    "integrity_hash": "ab3a36ef79d3b4865dd5582cb1999ad7ab462cedb0599d09d16fcfc9b80bfd26",
+    "signature": "0xc6e0209160a59887270a1beb4bbbafcd94b8dc54c11a45a66f9a821766e0fa2c6002f3d0ca0f91b876a476dcdd1a9602733e2286ade9f7693ff625b5f916c9651b",
+    "signed_by": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+    "operation_type": "DRIVE_ERASURE"
+  },
+  {
+    "id": "2c7f7f82-2fcc-4fae-9b50-8f478a455036",
+    "original_path": "C:\\Users\\HP\\OneDrive\\Desktop\\FORENSICVAULT\\storage\\erasure_sandbox\\user_c01305f1822843e2a14ed25c2f142ea3.txt",
+    "original_filename": "user_c01305f1822843e2a14ed25c2f142ea3.txt",
+    "original_size": 5900,
+    "pre_erasure_sha256": "6b8feb088c17925c43b89ee4a75b8c6a214f16ac805aa6b0091b381757401160",
+    "pattern_name": "dod_5220_22_m",
+    "passes_completed": 3,
+    "timestamp": "2026-09-07T09:30:28.055180+00:00",
+    "duration_seconds": 0.0218,
+    "status": "SUCCESS",
+    "error": null,
+    "metadata_stripped": true
+  },
+  {
+    "certificate_id": "7e6dfa7b-df57-4b4f-9103-48a89e0a7436",
+    "target_path": "C:\\Users\\HP\\OneDrive\\Desktop\\FORENSICVAULT\\storage\\drive_sandbox\\virtual_drive_custom_2d3fda3f.img",
+    "target_type": "VIRTUAL_DRIVE",
+    "total_bytes": 257496,
+    "total_mb": 0.25,
+    "pattern_name": "dod_5220_22_m",
+    "passes_completed": 3,
+    "start_timestamp": "2026-09-07T09:30:28.267770+00:00",
+    "end_timestamp": "2026-09-07T09:30:28.280784+00:00",
+    "duration_seconds": 0.0131,
+    "pre_erasure_fingerprint": {
+      "sample_size_bytes": 257496,
+      "sample_offsets": [
+        0
+      ],
+      "samples": {
+        "0": "7d15621c4dc73a29f914b63058835825ed8251a586b24655d9838db134b1d115"
+      },
+      "combined_hash": "7d15621c4dc73a29f914b63058835825ed8251a586b24655d9838db134b1d115"
+    },
+    "post_erasure_fingerprint": {
+      "sample_size_bytes": 257496,
+      "sample_offsets": [
+        0
+      ],
+      "samples": {
+        "0": "3161d311276930fb8743bffb63210a1d567aa2cb27c7a54dd884447f927b4f73"
+      },
+      "combined_hash": "3161d311276930fb8743bffb63210a1d567aa2cb27c7a54dd884447f927b4f73"
+    },
+    "verification_status": "VERIFIED",
+    "verification_details": "Offset 0: pre-hash 7d15621c... -> post-hash 3161d311... (PURGED)",
+    "integrity_hash": "dc96981916d3690e86348e4543ce1ebe05a635a56a57c0d19fba5b3d9fe1b79d",
+    "signature": "0x5ee1e542eff1f67edc0300803b25ad17623f6e4f8e109f28337d63846db1c8402ac68e278442535a0560f0e304b5dca7f3db64f56bdae4b6c2c6a79fc44618211b",
+    "signed_by": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+    "operation_type": "DRIVE_ERASURE"
+  },
+  {
+    "id": "3f18a753-f934-4148-8a6e-737f6be57c06",
+    "original_path": "C:\\Users\\HP\\OneDrive\\Desktop\\FORENSICVAULT\\storage\\erasure_sandbox\\user_9149303adaee4fd3baa3bb4336ccc0d9.png",
+    "original_filename": "user_9149303adaee4fd3baa3bb4336ccc0d9.png",
+    "original_size": 99840,
+    "pre_erasure_sha256": "62b4c594dc427e03cba5945a187f7b305a5e545c2a98a0783e432fcb8bf663a0",
+    "pattern_name": "dod_5220_22_m",
+    "passes_completed": 3,
+    "timestamp": "2026-09-07T09:37:15.127538+00:00",
+    "duration_seconds": 0.0196,
+    "status": "SUCCESS",
+    "error": null,
+    "metadata_stripped": true
+  },
+  {
+    "id": "6635cc7d-cb40-4f27-ad68-6248a9522663",
+    "original_path": "C:\\Users\\HP\\OneDrive\\Desktop\\FORENSICVAULT\\storage\\erasure_sandbox\\user_ebed12e674a649e5aaab8151ebba21bb.txt",
+    "original_filename": "user_ebed12e674a649e5aaab8151ebba21bb.txt",
+    "original_size": 57,
+    "pre_erasure_sha256": "740e064fa1dc47b6d27d9f2cd66fe4e805f070cdc376e9abccc72c424509774d",
+    "pattern_name": "dod_5220_22_m",
+    "passes_completed": 3,
+    "timestamp": "2026-09-07T09:49:43.784885+00:00",
+    "duration_seconds": 0.0284,
+    "status": "SUCCESS",
+    "error": null,
+    "metadata_stripped": true
+  },
+  {
+    "id": "11aa2c73-8b65-482b-b323-8e98122b96d8",
+    "original_path": "C:\\Users\\HP\\OneDrive\\Desktop\\FORENSICVAULT\\storage\\erasure_sandbox\\user_2328c6e0678e47db96b5d65daff94a81.txt",
+    "original_filename": "user_2328c6e0678e47db96b5d65daff94a81.txt",
+    "original_size": 5900,
+    "pre_erasure_sha256": "6b8feb088c17925c43b89ee4a75b8c6a214f16ac805aa6b0091b381757401160",
+    "pattern_name": "dod_5220_22_m",
+    "passes_completed": 3,
+    "timestamp": "2026-09-07T10:23:21.045844+00:00",
+    "duration_seconds": 0.0117,
+    "status": "SUCCESS",
+    "error": null,
+    "metadata_stripped": true
+  },
+  {
+    "certificate_id": "90571b39-4c35-41aa-8b26-6ab4d07992a1",
+    "target_path": "C:\\Users\\HP\\OneDrive\\Desktop\\FORENSICVAULT\\storage\\drive_sandbox\\virtual_drive_custom_a3f57fec.img",
+    "target_type": "VIRTUAL_DRIVE",
+    "total_bytes": 257496,
+    "total_mb": 0.25,
+    "pattern_name": "dod_5220_22_m",
+    "passes_completed": 3,
+    "start_timestamp": "2026-09-07T10:23:21.284058+00:00",
+    "end_timestamp": "2026-09-07T10:23:21.294552+00:00",
+    "duration_seconds": 0.0105,
+    "pre_erasure_fingerprint": {
+      "sample_size_bytes": 257496,
+      "sample_offsets": [
+        0
+      ],
+      "samples": {
+        "0": "7d15621c4dc73a29f914b63058835825ed8251a586b24655d9838db134b1d115"
+      },
+      "combined_hash": "7d15621c4dc73a29f914b63058835825ed8251a586b24655d9838db134b1d115"
+    },
+    "post_erasure_fingerprint": {
+      "sample_size_bytes": 257496,
+      "sample_offsets": [
+        0
+      ],
+      "samples": {
+        "0": "5e96b71b7d03188b405a9f1847d84c01da1451b7e6f8105a71ecb43cadfee9ae"
+      },
+      "combined_hash": "5e96b71b7d03188b405a9f1847d84c01da1451b7e6f8105a71ecb43cadfee9ae"
+    },
+    "verification_status": "VERIFIED",
+    "verification_details": "Offset 0: pre-hash 7d15621c... -> post-hash 5e96b71b... (PURGED)",
+    "integrity_hash": "3c91e5ef736f77565bbe2f2e8b7839eb57f59a3dc9b77608a39513bd81eaf087",
+    "signature": "0xd8934481a4b3cc0882ff92f7665ef67bd44433303a6850b2e21021bec57f01e66c79fde209e5204cd957f1b91e0f111ff5d59d9758a68e2b91aa0bc2451130f91b",
+    "signed_by": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+    "operation_type": "DRIVE_ERASURE"
+  },
+  {
+    "certificate_id": "73cb7da2-30b3-40a4-a2d3-7f0e645b8631",
+    "target_path": "C:\\Users\\HP\\OneDrive\\Desktop\\FORENSICVAULT\\storage\\drive_sandbox\\virtual_drive_b054c066.img",
+    "target_type": "VIRTUAL_DRIVE",
+    "total_bytes": 267904,
+    "total_mb": 0.26,
+    "pattern_name": "dod_5220_22_m",
+    "passes_completed": 3,
+    "start_timestamp": "2026-09-07T10:23:30.615729+00:00",
+    "end_timestamp": "2026-09-07T10:23:30.623444+00:00",
+    "duration_seconds": 0.0075,
+    "pre_erasure_fingerprint": {
+      "sample_size_bytes": 267904,
+      "sample_offsets": [
+        0
+      ],
+      "samples": {
+        "0": "e9d7201b4b3ec2acb37939d2339fa08a62bad90fc19d629f4721d8e9d8b51db5"
+      },
+      "combined_hash": "e9d7201b4b3ec2acb37939d2339fa08a62bad90fc19d629f4721d8e9d8b51db5"
+    },
+    "post_erasure_fingerprint": {
+      "sample_size_bytes": 267904,
+      "sample_offsets": [
+        0
+      ],
+      "samples": {
+        "0": "92d7b8c8de6711c925d509f0312fd47a9b8c80e9541c89c815f7b07c0eb8f349"
+      },
+      "combined_hash": "92d7b8c8de6711c925d509f0312fd47a9b8c80e9541c89c815f7b07c0eb8f349"
+    },
+    "verification_status": "VERIFIED",
+    "verification_details": "Offset 0: pre-hash e9d7201b... -> post-hash 92d7b8c8... (PURGED)",
+    "integrity_hash": "761193c9b34481de2620e97e661334f6fbba06ef41070e1e000709e5c7afd896",
+    "signature": "0x0940a6f8b25ee5688a2e44908aa68e86b6b179d5cbdb6aa31e1c97bff1324cf646a6348eb1b65df124dc1849ce7ec805c826ec9c5c695dac3f94cf3d1c9ee9cf1b",
+    "signed_by": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+    "operation_type": "DRIVE_ERASURE"
+  },
+  {
+    "id": "32c28c62-0269-4c3a-a11c-c7f2027aeab7",
+    "original_path": "C:\\Users\\HP\\OneDrive\\Desktop\\FORENSICVAULT\\storage\\erasure_sandbox\\user_236efeeb8513479e8485983d2492bdfe.txt",
+    "original_filename": "user_236efeeb8513479e8485983d2492bdfe.txt",
+    "original_size": 57,
+    "pre_erasure_sha256": "740e064fa1dc47b6d27d9f2cd66fe4e805f070cdc376e9abccc72c424509774d",
+    "pattern_name": "dod_5220_22_m",
+    "passes_completed": 3,
+    "timestamp": "2026-09-07T10:36:02.252172+00:00",
+    "duration_seconds": 0.0319,
+    "status": "SUCCESS",
+    "error": null,
+    "metadata_stripped": true
+  },
+  {
+    "id": "3d3ccf7a-9938-49b0-b09d-e4c32a262dea",
+    "original_path": "C:\\Users\\HP\\OneDrive\\Desktop\\FORENSICVAULT\\storage\\erasure_sandbox\\user_386753d2f181481c8c85483127e0b3e8.txt",
+    "original_filename": "user_386753d2f181481c8c85483127e0b3e8.txt",
+    "original_size": 57,
+    "pre_erasure_sha256": "740e064fa1dc47b6d27d9f2cd66fe4e805f070cdc376e9abccc72c424509774d",
+    "pattern_name": "dod_5220_22_m",
+    "passes_completed": 3,
+    "timestamp": "2026-09-07T11:37:42.981823+00:00",
+    "duration_seconds": 0.0684,
+    "status": "SUCCESS",
+    "error": null,
+    "metadata_stripped": true
+  },
+  {
+    "id": "b5c675a5-0504-4e76-a441-10ebbcf037eb",
+    "original_path": "C:\\Users\\HP\\OneDrive\\Desktop\\FORENSICVAULT\\storage\\erasure_sandbox\\user_bf365839331145dfa0cdfdcea9fb4890.png",
+    "original_filename": "user_bf365839331145dfa0cdfdcea9fb4890.png",
+    "original_size": 193762,
+    "pre_erasure_sha256": "1b0b9c73e066e8a58bd611cb2890afa2ed9568519fccd3fe210710c5a66ced9f",
+    "pattern_name": "dod_5220_22_m",
+    "passes_completed": 3,
+    "timestamp": "2026-09-07T17:41:54.761505+00:00",
+    "duration_seconds": 0.0268,
+    "status": "SUCCESS",
+    "error": null,
+    "metadata_stripped": true
+  }
+]
